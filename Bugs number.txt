@@ -1,0 +1,1 @@
+In this theme switcher I found three bugs that were distributed between css(1 bug) and javascript(2 bugs)
